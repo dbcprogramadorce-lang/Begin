@@ -1,0 +1,110 @@
+import '../models/arena.dart';
+
+class DataService {
+  static List<Arena> getArenas() {
+    return [
+      Arena(
+        id: '1',
+        name: 'Arena Alvinegra',
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuB6ypSN0V42XKxiltga1gljyR4LoTrIQrxpNNIpHq3kvTLhXFH2Q17b3mss5wEQqtRX2NClFHjS-KGYJECi7oS4qTBccWyHUrckppa55k_LjfJPBT4M8Svf4YIkgjerFbpkU7pXXGXNQeAVhLgXb73Ckx58EVDE4F3uueHQjdsdKe2ZmhcjDLndr1it4HywJt_FOVe92rIP63eb_SnAzuIgv1XYGoRSQSO1-oUtxCAe2BLDS3BXAiABtTPcmSmwapgLhj2cCvd1Ez8',
+        rating: 4.9,
+        reviewCount: 120,
+        pricePerHour: 180,
+        distance: '1.2 km de você',
+        neighborhood: 'Barra Funda',
+        tags: ['Sintético', 'Coberta'],
+        isAvailable: true,
+        type: 'Gramado Sintético',
+        capacity: '12 Jogadores',
+        structure: 'Coberta',
+      ),
+      Arena(
+        id: '2',
+        name: 'Campão Club',
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBzEljcb4MO_wwMyrurcJYCHqAjlcYuZm-dVzca-JOO7eCWFi6BN4P0vSgN2VhFEPWeYezJ9yRXtp6_91-EPDhxWc3H0Lv2tBwwuf99ueoKfor4hs5W5EmVyImE537wxP6J-pb-cu6egrwF4_YG5GYzS53uCJtGTbLZ_NoQZDOu2bnK-ja7islCzvd9_CRaS8rbcbUEP16k-LZN-VijDu8lqT5r72yB4RmNp2xZVdAV6itz1dPRFy3zBQHtZSGIGvRP5Loo-NdfqEs',
+        rating: 4.7,
+        reviewCount: 85,
+        pricePerHour: 150,
+        distance: '3.5 km de você',
+        neighborhood: 'Perdizes',
+        tags: ['Gramado', 'Churrasco'],
+        isLastSlot: true,
+        type: 'Gramado Natural',
+        capacity: '14 Jogadores',
+        structure: 'Aberta',
+      ),
+      Arena(
+        id: '3',
+        name: 'Gol de Ouro',
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBQWHinEg4ApBEPOPt_p7YSJq4N8XrvaukFpia6605bbCyXB-ptpbrMQLSGkC4pwAUN88jWOlN3Wc48uKV44QVKZi2HcUypFgvb9WlBtNv8QsMLxO_lwb7NOh_3GucO1JRFUoiBXumslHOGLY9pCZK4CE3gJJ0_DpdvlvskMYzis7sWG5W-rng0Q_YKTnP8_JULuiNHcP4LmVOtT78cTP5MtxuZ8E6ZD-qM4dFdM8m3FaqarPRbCJAD5lVxLhLgouLA6V9ywhzZ97Q',
+        rating: 4.8,
+        reviewCount: 210,
+        pricePerHour: 210,
+        distance: '0.8 km de você',
+        neighborhood: 'Pinheiros',
+        tags: ['VIP Lounge', 'Estac.'],
+        type: 'Gramado Sintético',
+        capacity: '12 Jogadores',
+        structure: 'Coberta',
+      ),
+    ];
+  }
+
+  static List<Booking> getBookings() {
+    return [
+      Booking(
+        id: '1',
+        arenaName: 'Arena Central Park',
+        arenaImage: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD5Cd5bnaZk9bmMdzTiZICkqd4dhDouAOqlTmpZDoYj3oqEQe9nrkKBxoWDyNTtD1CMxbF8u2tb17VCjWiBNEs2OVEo8J6c7KBAikeJFBfzGDp4u070z3Ps_88qlFDBDXTbtJIAaZFlsGah0Rufiq_4dZncas1CCHgLvU10aBk1DZ__CY-_8qVqVbrspGUT6u43ImHMPzwA4yrjtc1CuSd7IlWhiyF79EDnc-FgISzzQMWEwFVb9hJxdwbYLbua4EscYPXkRfjA45M',
+        location: 'Quadra 02',
+        type: 'Gramado Sintético',
+        date: '12 de Out',
+        time: '19:00 - 20:00',
+        status: 'Confirmado',
+      ),
+      Booking(
+        id: '2',
+        arenaName: 'Arena Elite Sports',
+        arenaImage: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAO9EmRhK-BlOXWQCXFFCgfDlK9T4cwp2xTTwqUTwQa3JyQkYgkPMtoLwsjYoxFqtqJwq7a0iIom9_h4ceDI99_Qh-ByAk9O-8rbbA1sKcl8-lgV37X8Xuc56PlYViktvyt-CzrTZEZRZSWnGiE37ZWU6oSSt-4Y7nZoLhB7B2rcwAXU0rzaxloTlA8yMKtIfzz5eyrvuYGtRrWBqSEAVew0dD0PEH5cj0odglvnfODAMw_J2dJorVxPQX2V__9wfd8nuJilZdOIe0',
+        location: 'Quadra Coberta',
+        type: 'Profissional',
+        date: '15 de Out',
+        time: '21:00 - 22:30',
+        status: 'Confirmado',
+      ),
+      Booking(
+        id: '3',
+        arenaName: 'Arena Gol de Ouro',
+        arenaImage: '',
+        location: '',
+        type: '',
+        date: '03 de Outubro',
+        time: '18:00',
+        status: 'FINALIZADA',
+        isPast: true,
+      ),
+      Booking(
+        id: '4',
+        arenaName: 'Campão Club',
+        arenaImage: '',
+        location: '',
+        type: '',
+        date: '28 de Setembro',
+        time: '20:00',
+        status: 'FINALIZADA',
+        isPast: true,
+      ),
+      Booking(
+        id: '5',
+        arenaName: 'Beach Tennis & Soccer',
+        arenaImage: '',
+        location: '',
+        type: '',
+        date: '20 de Setembro',
+        time: '19:00',
+        status: 'FINALIZADA',
+        isPast: true,
+      ),
+    ];
+  }
+}
